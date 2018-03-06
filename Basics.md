@@ -3,9 +3,6 @@
 phpQuery::newDocumentFileXHTML('my-xhtml.html')->find('p');
 $ul = pq('ul');
 ```
-# Table of Contents
-  * [Loading documents](#Loading_documents.md)
-  * [pq() function](#pq_function.md)
 
 ## Loading documents
   * phpQuery::**newDocument**($html, $contentType = null) Creates new document from markup. If no $contentType, autodetection is made (based on markup). If it fails, text/html in utf-8 is used.
@@ -13,16 +10,18 @@ $ul = pq('ul');
   * phpQuery::**newDocumentHTML**($html, $charset = 'utf-8')
   * phpQuery::**newDocumentXHTML**($html, $charset = 'utf-8')
   * phpQuery::**newDocumentXML**($html, $charset = 'utf-8')
-  * phpQuery::**newDocumentPHP**($html, $contentType = null) Read more about it on [PHPSupport page](PHPSupport.md)
+  * phpQuery::**newDocumentPHP**($html, $contentType = null) Read more about it on [PHPSupport page](PHPSupport)
   * phpQuery::**newDocumentFileHTML**($file, $charset = 'utf-8')
   * phpQuery::**newDocumentFileXHTML**($file, $charset = 'utf-8')
   * phpQuery::**newDocumentFileXML**($file, $charset = 'utf-8')
-  * phpQuery::**newDocumentFilePHP**($file, $contentType) Read more about it on [PHPSupport page](PHPSupport.md)
+  * phpQuery::**newDocumentFilePHP**($file, $contentType) Read more about it on [PHPSupport page](PHPSupport)
+
 ## pq function
 **`pq($param, $context = null);`**
 
 **pq();** function is equivalent of jQuery's **$();**. It's used for 3 type of things:
-  1. Importing markup
+
+1. Importing markup
 ```
 // Import into selected document:
 // doesn't accept text nodes at beginning of input string
@@ -34,7 +33,8 @@ pq('<div/>', DOMNode)
 // Import into document from phpQuery object:
 pq('<div/>', $pq)
 ```
-  1. Running queries
+
+2. Running queries
 ```
 // Run query on last selected document:
 pq('div.myClass')
@@ -46,7 +46,8 @@ pq('div.myClass', DOMNode)
 // and use object's stack as root node(s) for query:
 pq('div.myClass', $pq)
 ```
-  1. Wrapping DOMNodes with phpQuery objects
+
+3. Wrapping DOMNodes with phpQuery objects
 ```
 foreach(pq('li') as $li)
   // $li is pure DOMNode, change it to phpQuery object

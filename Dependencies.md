@@ -1,10 +1,10 @@
 **phpQuery** depends on following code parts:
-  * [PHP5](#PHP5.md)
-  * [PHP5 DOM extension](#DOM_extension.md)
-  * [Zend Framework](#Zend_Framework.md)
+  * [PHP5](#php5)
+  * [PHP5 DOM extension](#dom-extension)
+  * [Zend Framework](#zend-framework)
 
 ## PHP5
-Required version of PHP is [PHP5](http://www.php.net/), **5.2** recommended.
+Required version of PHP is [PHP5](http://www.php.net/), **5.3** required.
 
 ## DOM extension
 PHP5's build-in [DOM extension](http://php.net/manual/en/book.dom.php) is required. Users of

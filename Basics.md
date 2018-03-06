@@ -3,6 +3,9 @@
 phpQuery::newDocumentFileXHTML('my-xhtml.html')->find('p');
 $ul = pq('ul');
 ```
+## Table of Contents
+  * [Loading documents](#loading-documents)
+  * [pq() function](#pq-function)
 
 ## Loading documents
   * phpQuery::**newDocument**($html, $contentType = null) Creates new document from markup. If no $contentType, autodetection is made (based on markup). If it fails, text/html in utf-8 is used.

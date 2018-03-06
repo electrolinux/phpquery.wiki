@@ -1,14 +1,14 @@
 phpQuery is almost a full port of the [jQuery JavaScript Library](http://jquery.com/).
 
 ## Ported Sections
-  1. [Selectors](Selectors.md)
-  1. [Attributes](Attributes.md)
-  1. [Traversing](Traversing.md)
-  1. [Manipulation](Manipulation.md)
-  1. [Ajax](Ajax.md)
-  1. [Events](Events.md)
-  1. [Utilities](Utilities.md)
-  1. [Plugin ports](PluginsClientSidePorts.md)
+  1. [Selectors](Selectors)
+  1. [Attributes](Attributes)
+  1. [Traversing](Traversing)
+  1. [Manipulation](Manipulation)
+  1. [Ajax](Ajax)
+  1. [Events](Events)
+  1. [Utilities](Utilities)
+  1. [Plugin ports](PluginsClientSidePorts)
 
 ## Additional methods
 phpQuery features many additional methods comparing to jQuery:

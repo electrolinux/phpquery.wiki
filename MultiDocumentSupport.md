@@ -7,6 +7,7 @@
     * [DOMDocument](http://www.php.net/manual/en/class.domdocument.php) object
     * internal document ID
   * last created (or selected) document is assumed to be default in pq();
+
 ## What MultiDocumentSupport is NOT
   * it's **not possible** to fetch nodes from several document in one query
   * it's **not possible** to operate on nodes from several document in one phpQuery object

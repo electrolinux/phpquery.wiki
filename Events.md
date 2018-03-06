@@ -1,10 +1,10 @@
-# Table of Contents
-  * [Example](#Example.md)
-  * [Server Side Events](#Server_Side_Events.md)
-  * [Page Load](#Page_Load.md)
-  * [Event Handling](#Event_Handling.md)
-  * [Interaction Helpers](#Interaction_Helpers.md)
-  * [Event Helpers](#Event_Helpers.md)
+## Table of Contents
+  * [Example](#example)
+  * [Server Side Events](#server-side-events)
+  * [Page Load](#page-load)
+  * [Event Handling](#event-handling)
+  * [Interaction Helpers](#interaction-helpers)
+  * [Event Helpers](#event-elpers)
 
 ## Example
 ```
@@ -18,7 +18,7 @@ function submitHandler($e) {
 ## Server Side Events
 phpQuery support **server-side** events, same as jQuery handle client-side ones. On server there isn't, of course, events such as _mouseover_ (but they can be triggered).
 
-By default, phpQuery automatically fires up only **change** event for form elements. If you load WebBrowser plugin, **submit** and **click** will be handled properly - eg submitting form with inputs' data to action URL via new [Ajax](Ajax.md) request.
+By default, phpQuery automatically fires up only **change** event for form elements. If you load WebBrowser plugin, **submit** and **click** will be handled properly - eg submitting form with inputs' data to action URL via new [Ajax](Ajax) request.
 
 $this (`this` in JS) context for handler scope **isn't available**. You have to use one of following manually:
   * $event->**target**

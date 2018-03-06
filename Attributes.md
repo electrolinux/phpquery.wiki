@@ -4,12 +4,13 @@ pq('a')->attr('href', 'newVal')
     ->removeClass('className')
     ->html('newHtml')->...
 ```
-# Table of Contents
+## Table of Contents
   * [Attr](#attr)
   * [Class](#class)
   * [HTML](#html)
   * [Text](#text)
   * [Value](#value)
+
 ## Attr
   * **[attr](http://docs.jquery.com/Attributes/attr)**[($name)](http://docs.jquery.com/Attributes/attr) Access a property on the first matched element. This method makes it easy to retrieve a property value from the first matched element. If the element does not have an attribute with such a name, undefined is returned.
   * **[attr](http://docs.jquery.com/Attributes/attr)**[($properties)](http://docs.jquery.com/Attributes/attr) Set a key/value object as properties to all matched elements.

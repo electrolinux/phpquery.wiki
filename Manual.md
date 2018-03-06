@@ -1,3 +1,3 @@
-Welcome to the phpquery wiki!
+The phpQuery manual
 
 (will try to put all the phpquery/wiki content here...)

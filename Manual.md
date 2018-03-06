@@ -2,7 +2,7 @@ The phpQuery manual
 
 Thanks to @stevecoug for the conversion to markdown
 
-  1. [Basics](Basics.md)
+  1. [Basics](Basics)
   1. [Ported jQuery sections](jQueryPortingState.md)
     1. [Selectors](Selectors.md)
     1. [Attributes](Attributes.md)
